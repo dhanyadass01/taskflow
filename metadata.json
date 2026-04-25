@@ -1,0 +1,6 @@
+{
+  "name": "TaskFlow Pro",
+  "description": "A full-stack real-time task management application with Kanban board, authentication, and progress tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
